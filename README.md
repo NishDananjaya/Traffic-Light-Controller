@@ -172,12 +172,3 @@ See [`LICENSE`](LICENSE) for full details.
 
 > **"From blinking LEDs to thinking intersections — one FSM at a time."**  
 > **Star this repo if you're into smart embedded systems!**
-
----
-
-### Suggested GitHub Repo Name:
-```
-smart-traffic-light-sv
-```
-
-Let me know your **GitHub username**, and I’ll generate a **ready-to-push version** with live links!
